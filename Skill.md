@@ -34,4 +34,4 @@
 
  * 双击下载项中应用图标，打开下载保存目录（1.3.0版本支持）
 
-  ![快捷键](https://apk-downloader.googlecode.com/files/Shortcuts-01.jpg)
+  ![快捷键](https://raw.githubusercontent.com/chenfeicqq/apk-downloader/master/snapshot/Shortcuts-01.jpg)

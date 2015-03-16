@@ -1,4 +1,3 @@
-Welcome to the apk-downloader wiki!
 **由于Google官方下载链接出现问题，目前已无法下载**
 
 ## APK Downloader
@@ -8,10 +7,10 @@ Welcome to the apk-downloader wiki!
 > [使用技巧](https://github.com/chenfeicqq/apk-downloader/wiki/Skill)
 
  * Windows（1.4.2）
-     + [下载](https://apk-downloader.googlecode.com/files/APK%20Downloader-1.4.2-Windows-All.zip)（文件较大，下载耗时较长，包含程序运行必须的JRE）
-     + [下载](https://apk-downloader.googlecode.com/files/APK%20Downloader-1.4.2-Windows-ExcludeJRE.zip)（文件较小，下载耗时短，如果您的电脑上已安装JRE1.6或以上版本）
+     + [下载](https://github.com/chenfeicqq/apk-downloader/releases/download/1.4.2/APK.Downloader-1.4.2-Windows-All.zip)（文件较大，下载耗时较长，包含程序运行必须的JRE）
+     + [下载](https://github.com/chenfeicqq/apk-downloader/releases/download/1.4.2/APK.Downloader-1.4.2-Windows-ExcludeJRE.zip)（文件较小，下载耗时短，如果您的电脑上已安装JRE1.6或以上版本）
  * Linux/Mac OS/Unix（1.4.2）
-     + [下载](https://apk-downloader.googlecode.com/files/APK%20Downloader-1.4.2-Other-ExcludeJRE.zip)（需要您的系统中已安装JRE1.6或以上版本）
+     + [下载](https://github.com/chenfeicqq/apk-downloader/releases/download/1.4.2/APK.Downloader-1.4.2-Other-ExcludeJRE.zip)（需要您的系统中已安装JRE1.6或以上版本）
      + 使用说明：解压后，在控制台下进入程序目录，执行命令：
 ```
 sh APK\ Downloader.sh
@@ -67,7 +66,7 @@ sh APK\ Downloader.sh
  * 登录信息( * 下面三项必须正确填写 * )
      + 用户名
      + 密码（如果您开启了Google两步验证，请输入应用专用密码，而不是帐户密码）
-     + 手机DeviceID（可安装[DeviceID](https://apk-downloader.googlecode.com/files/DeviceID-1.0.apk)来获取您的手机的Device ID）
+     + 手机DeviceID（可安装[DeviceID](https://github.com/chenfeicqq/apk-downloader/raw/master/support/DeviceID/DeviceID-1.0.apk)来获取您的手机的Device ID）
  * 代理
  * 下载存放目录
  * 登录（使用当前配置进行登录）
@@ -87,8 +86,8 @@ sh APK\ Downloader.sh
 
 ![选项](https://raw.githubusercontent.com/chenfeicqq/apk-downloader/master/snapshot/option.1.4.0.png)
 
-![搜索](https://apk-downloader.googlecode.com/files/search.1.4.0.png)
+![搜索](https://raw.githubusercontent.com/chenfeicqq/apk-downloader/master/snapshot/search.1.4.0.png)
 
-![选择](https://apk-downloader.googlecode.com/files/select.1.4.0.png)
+![选择](https://raw.githubusercontent.com/chenfeicqq/apk-downloader/master/snapshot/select.1.4.0.png)
 
-![下载](https://apk-downloader.googlecode.com/files/download.1.4.0.png)
+![下载](https://raw.githubusercontent.com/chenfeicqq/apk-downloader/master/snapshot/download.1.4.0.png)

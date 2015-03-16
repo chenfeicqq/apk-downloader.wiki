@@ -85,7 +85,7 @@ sh APK\ Downloader.sh
 
 ## 图例
 
-![选项](https://apk-downloader.googlecode.com/files/option.1.4.0.png)
+![选项](https://raw.githubusercontent.com/chenfeicqq/apk-downloader/master/snapshot/option.1.4.0.png)
 
 ![搜索](https://apk-downloader.googlecode.com/files/search.1.4.0.png)
 
